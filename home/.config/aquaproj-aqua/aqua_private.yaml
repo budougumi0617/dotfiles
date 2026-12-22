@@ -26,7 +26,7 @@ packages:
   - name: golang/go@go1.27.4
   - name: atuinsh/atuin@v18.29.0
   - name: jorgerojas26/lazysql@v0.7.0
-  - name: ajeetdsouza/zoxide@v0.10.0
+  - name: ajeetdsouza/zoxide@v0.11.0
   - name: sst/opencode@v2.6.6
   - name: starship/starship@v1.27.0
   - name: neovim/neovim@v0.12.6
