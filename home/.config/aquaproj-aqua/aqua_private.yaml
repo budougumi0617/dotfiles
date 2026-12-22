@@ -29,7 +29,7 @@ packages:
   - name: ajeetdsouza/zoxide@v0.10.0
   - name: sst/opencode@v2.6.6
   - name: starship/starship@v1.27.0
-  - name: neovim/neovim@v0.12.6
+  - name: neovim/neovim@v0.13.0
   - name: direnv/direnv@v2.38.2
   - name: anthropics/claude-code@v2.1.354
   - name: evilmartians/lefthook@v2.3.3
