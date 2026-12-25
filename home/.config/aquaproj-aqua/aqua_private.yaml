@@ -23,7 +23,7 @@ packages:
   - name: suzuki-shunsuke/pinact@v5.0.2
   - name: sharkdp/bat@v0.27.0
   - name: golang/tools/goimports@v0.52.0
-  - name: golang/go@go1.27.4
+  - name: golang/go@go1.27.5
   - name: atuinsh/atuin@v18.29.0
   - name: jorgerojas26/lazysql@v0.7.0
   - name: ajeetdsouza/zoxide@v0.10.0
