@@ -14,7 +14,7 @@ packages:
   - name: nodejs/node@v26.15.1
   - name: BurntSushi/ripgrep@16.0.0
   - name: gohugoio/hugo@v0.169.0
-  - name: junegunn/fzf@v0.75.0
+  - name: junegunn/fzf@v0.76.0
   - name: jqlang/jq@jq-1.8.2
   - name: x-motemen/ghq@v1.12.0
   - name: jesseduffield/lazygit@v0.66.3
@@ -28,10 +28,10 @@ packages:
   - name: jorgerojas26/lazysql@v0.7.0
   - name: ajeetdsouza/zoxide@v0.10.0
   - name: sst/opencode@v2.6.6
-  - name: starship/starship@v1.27.0
+  - name: starship/starship@v1.28.1
   - name: neovim/neovim@v0.12.6
   - name: direnv/direnv@v2.38.2
-  - name: anthropics/claude-code@v2.1.354
+  - name: anthropics/claude-code@v2.1.358
   - name: evilmartians/lefthook@v2.3.3
   - name: k1LoW/mo@v1.8.2
   - name: tak848/ccgate@v0.11.1
